@@ -1,0 +1,21 @@
+{
+  "name": "whatsapp-flow-endpoint",
+  "version": "1.0.0",
+  "description": "WhatsApp Flow Endpoint para Seguro de Celular",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "generate-keys": "node generate-keys.js"
+  },
+  "keywords": ["whatsapp", "flow", "endpoint", "insurance"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
